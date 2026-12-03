@@ -1,0 +1,129 @@
+block,model,repeat,delta_mae
+Binder constituents,GBDT,0,8.917658506372907
+Binder constituents,DynamicContext,0,8.794211616744278
+Water and admixture,GBDT,0,2.7177474913422746
+Water and admixture,DynamicContext,0,3.519682960789173
+Aggregates,GBDT,0,0.12828796183584856
+Aggregates,DynamicContext,0,0.582386308756643
+Age,GBDT,0,8.45297727048457
+Age,DynamicContext,0,8.375777069221083
+Binder constituents,GBDT,1,8.627695219555632
+Binder constituents,DynamicContext,1,8.690042779641303
+Water and admixture,GBDT,1,1.858701675633312
+Water and admixture,DynamicContext,1,2.181750872654627
+Aggregates,GBDT,1,0.18520882437619246
+Aggregates,DynamicContext,1,0.5436544973319837
+Age,GBDT,1,8.539303018119618
+Age,DynamicContext,1,8.46024437033925
+Binder constituents,GBDT,2,9.578099602763617
+Binder constituents,DynamicContext,2,9.507027037456155
+Water and admixture,GBDT,2,2.0579318758342877
+Water and admixture,DynamicContext,2,2.821767782863134
+Aggregates,GBDT,2,0.05283536445562742
+Aggregates,DynamicContext,2,0.28123861574237097
+Age,GBDT,2,8.505783058823363
+Age,DynamicContext,2,8.406097463836144
+Binder constituents,GBDT,3,7.427700021460668
+Binder constituents,DynamicContext,3,7.8875998123988476
+Water and admixture,GBDT,3,2.693188867641094
+Water and admixture,DynamicContext,3,3.146995552498498
+Aggregates,GBDT,3,0.09557403377488516
+Aggregates,DynamicContext,3,0.26316027031007216
+Age,GBDT,3,9.130396637532542
+Age,DynamicContext,3,9.16448659899256
+Binder constituents,GBDT,4,8.393243418663968
+Binder constituents,DynamicContext,4,8.492145823550317
+Water and admixture,GBDT,4,2.451890958842978
+Water and admixture,DynamicContext,4,2.885118546971733
+Aggregates,GBDT,4,0.14994550969529996
+Aggregates,DynamicContext,4,0.44989320858274695
+Age,GBDT,4,8.011439554763708
+Age,DynamicContext,4,8.151537038987005
+Binder constituents,GBDT,5,9.036946252127393
+Binder constituents,DynamicContext,5,8.775125185496783
+Water and admixture,GBDT,5,2.5943138377965385
+Water and admixture,DynamicContext,5,3.216724901286905
+Aggregates,GBDT,5,0.13833056188370207
+Aggregates,DynamicContext,5,0.1292862401809005
+Age,GBDT,5,8.750305381549126
+Age,DynamicContext,5,8.73493086157736
+Binder constituents,GBDT,6,7.778103380358113
+Binder constituents,DynamicContext,6,7.433983459356271
+Water and admixture,GBDT,6,2.8582210710361178
+Water and admixture,DynamicContext,6,3.073254376551632
+Aggregates,GBDT,6,0.18685314874426506
+Aggregates,DynamicContext,6,0.5880328028420267
+Age,GBDT,6,8.175462432420744
+Age,DynamicContext,6,8.32018178180979
+Binder constituents,GBDT,7,9.554308878048998
+Binder constituents,DynamicContext,7,9.279937635701597
+Water and admixture,GBDT,7,1.311251449057659
+Water and admixture,DynamicContext,7,1.7317650039004215
+Aggregates,GBDT,7,0.18822229046120142
+Aggregates,DynamicContext,7,0.523955872886102
+Age,GBDT,7,8.253563201687045
+Age,DynamicContext,7,8.418628671048555
+Binder constituents,GBDT,8,8.540340932455942
+Binder constituents,DynamicContext,8,8.202883802002045
+Water and admixture,GBDT,8,2.8486461720468865
+Water and admixture,DynamicContext,8,3.504266752306296
+Aggregates,GBDT,8,0.1901625901244488
+Aggregates,DynamicContext,8,0.7508121845958753
+Age,GBDT,8,8.368299100330807
+Age,DynamicContext,8,8.5239778577727
+Binder constituents,GBDT,9,7.8382466440395575
+Binder constituents,DynamicContext,9,7.882077511573587
+Water and admixture,GBDT,9,1.8945327552893465
+Water and admixture,DynamicContext,9,1.9320753147173813
+Aggregates,GBDT,9,0.27120534194667645
+Aggregates,DynamicContext,9,0.5893154074336859
+Age,GBDT,9,8.985046689655649
+Age,DynamicContext,9,9.209026468427112
+Binder constituents,GBDT,10,9.229638393082285
+Binder constituents,DynamicContext,10,9.281962297159755
+Water and admixture,GBDT,10,2.954885083469626
+Water and admixture,DynamicContext,10,3.4646983494916164
+Aggregates,GBDT,10,0.17016518042561302
+Aggregates,DynamicContext,10,0.3740705738904877
+Age,GBDT,10,8.46100274888417
+Age,DynamicContext,10,8.618922387804378
+Binder constituents,GBDT,11,8.064629396118809
+Binder constituents,DynamicContext,11,7.953064687107738
+Water and admixture,GBDT,11,2.6474020501625395
+Water and admixture,DynamicContext,11,3.078714061892704
+Aggregates,GBDT,11,0.3791139725594679
+Aggregates,DynamicContext,11,0.5316188668748314
+Age,GBDT,11,8.337008215884712
+Age,DynamicContext,11,8.13024580845314
+Binder constituents,GBDT,12,7.898351391277721
+Binder constituents,DynamicContext,12,8.276269651088139
+Water and admixture,GBDT,12,2.6313680054522504
+Water and admixture,DynamicContext,12,3.194800574072125
+Aggregates,GBDT,12,0.26739444022997993
+Aggregates,DynamicContext,12,0.6213437718923442
+Age,GBDT,12,8.369865595152442
+Age,DynamicContext,12,8.540895044356557
+Binder constituents,GBDT,13,7.492301132603901
+Binder constituents,DynamicContext,13,7.582941064779095
+Water and admixture,GBDT,13,2.3932406262827515
+Water and admixture,DynamicContext,13,2.8843322445308193
+Aggregates,GBDT,13,0.08812340232225324
+Aggregates,DynamicContext,13,0.34119026484529424
+Age,GBDT,13,8.20733035809646
+Age,DynamicContext,13,8.146951518745102
+Binder constituents,GBDT,14,7.546129625923275
+Binder constituents,DynamicContext,14,7.70359361484488
+Water and admixture,GBDT,14,2.3283668611411983
+Water and admixture,DynamicContext,14,2.5396713751537074
+Aggregates,GBDT,14,0.20223782000118629
+Aggregates,DynamicContext,14,0.2701373596749299
+Age,GBDT,14,9.253981310111024
+Age,DynamicContext,14,9.247923332027167
+Binder constituents,GBDT,15,6.460535276872335
+Binder constituents,DynamicContext,15,6.815174750343654
+Water and admixture,GBDT,15,1.9377048413395732
+Water and admixture,DynamicContext,15,2.1534513189325475
+Aggregates,GBDT,15,0.3926542514972242
+Aggregates,DynamicContext,15,0.4250305624003756
+Age,GBDT,15,7.601975849487433
+Age,DynamicContext,15,7.636377900897547

@@ -1,0 +1,11 @@
+fold,policy,calibration_units,test_publications,margin_mpa
+1,recipe_recalibration,482,21,15.05933006932235
+1,publication_recalibration,86,21,19.50509661250254
+2,recipe_recalibration,484,21,16.49509661250254
+2,publication_recalibration,86,21,22.48240895913227
+3,recipe_recalibration,487,21,15.350566413023046
+3,publication_recalibration,86,21,22.46206265208439
+4,recipe_recalibration,482,22,15.732895135791892
+4,publication_recalibration,85,22,20.48811136402774
+5,recipe_recalibration,497,22,16.53299127395738
+5,publication_recalibration,85,22,22.48240895913227

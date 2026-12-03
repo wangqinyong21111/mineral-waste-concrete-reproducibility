@@ -1,0 +1,13 @@
+threshold_mpa,screen,candidates,eligible_candidates,pass_count,pareto_count,historical_test_mixes,historical_eligible_mixes,historical_selected,historical_false_acceptance,historical_observed_passes
+25,deterministic,5043,4365,3881,122,85,68,59,4,55
+25,reliable,5043,4365,2399,95,85,68,30,1,55
+30,deterministic,5043,4365,3082,107,85,68,46,5,44
+30,reliable,5043,4365,1477,83,85,68,21,0,44
+35,deterministic,5043,4365,2159,90,85,68,27,3,30
+35,reliable,5043,4365,818,63,85,68,15,0,30
+40,deterministic,5043,4365,1286,76,85,68,20,5,16
+40,reliable,5043,4365,494,54,85,68,7,0,16
+45,deterministic,5043,4365,726,62,85,68,12,3,11
+45,reliable,5043,4365,260,38,85,68,4,0,11
+50,deterministic,5043,4365,432,51,85,68,7,0,8
+50,reliable,5043,4365,68,14,85,68,3,0,8

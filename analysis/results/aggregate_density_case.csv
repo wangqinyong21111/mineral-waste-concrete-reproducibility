@@ -1,0 +1,9 @@
+doi,material,mix_id,volume_replacement,reported_mass_fraction,density_based_mass_fraction,natural_sand_kg_m3,waste_aggregate_kg_m3,particle_density_kg_m3,cylinder_or_cube,strength_28d_mpa,n,feasible_at_28_mpa,mass_source,strength_source,pareto_28_mpa
+10.3390/buildings14082548,Copper slag,Z-1,0,0,0,671,0,3193,100 mm cube,24.1,3,False,Table 3 or 4,Section 3.3 and Fig. 12(a),False
+10.3390/buildings14082548,Copper slag,W1+1,0.2,0.23613087,0.23580238,537,166,3193,100 mm cube,26.4,3,False,Table 3 or 4,Section 3.3 and Fig. 12(a),False
+10.3390/buildings14082548,Copper slag,W1+2,0.3,0.3454039,0.34596215,470,248,3193,100 mm cube,30.8,3,True,Table 3 or 4,Section 3.3 and Fig. 12(a),True
+10.3390/buildings14082548,Copper slag,W1+3,0.4,0.45170068,0.45140312,403,332,3193,100 mm cube,29,3,True,Table 3 or 4,Section 3.3 and Fig. 12(a),True
+10.3390/buildings14082548,Steel slag,Z-1,0,0,0,671,0,3353,100 mm cube,24.1,3,False,Table 3 or 4,Section 3.3 and Fig. 12(a),False
+10.3390/buildings14082548,Steel slag,W3+1,0.2,0.24472574,0.24472666,537,174,3353,100 mm cube,27.2,3,False,Table 3 or 4,Section 3.3 and Fig. 12(a),False
+10.3390/buildings14082548,Steel slag,W3+2,0.3,0.35704514,0.35710736,470,261,3353,100 mm cube,26.2,3,False,Table 3 or 4,Section 3.3 and Fig. 12(a),False
+10.3390/buildings14082548,Steel slag,W3+3,0.4,0.46338216,0.46353771,403,348,3353,100 mm cube,27.7,3,False,Table 3 or 4,Section 3.3 and Fig. 12(a),False
