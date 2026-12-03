@@ -1,0 +1,9 @@
+﻿doi,original_material_label,material_role,particle_density_kg_m3,water_absorption_pct,SiO2_mass_pct,Fe2O3_mass_pct,MgO_mass_pct,Al2O3_mass_pct,CaO_mass_pct,source_location
+10.3390/buildings14082548,River sand,natural fine aggregate,2587,,,,,,,Section 2.1.2
+10.3390/buildings14082548,Natural gravel,natural coarse aggregate,2667,,,,,,,Section 2.1.2
+10.3390/buildings14082548,RCA,recycled coarse aggregate,2538,4.08,,,,,,Section 2.1.3
+10.3390/buildings14082548,RFA,recycled fine aggregate,2514,9.45,,,,,,Section 2.1.3
+10.3390/buildings14082548,SS fine,steel slag fine aggregate,3353,,27.3,21.6,17.1,10.7,10.3,Section 2.1.4 and Table 2
+10.3390/buildings14082548,SS coarse,steel slag coarse aggregate,3286,,27.3,21.6,17.1,10.7,10.3,Section 2.1.4 and Table 2
+10.3390/buildings14082548,CS,copper slag fine aggregate,3193,,27.5,37.2,0.73,11.4,5.34,Section 2.1.4 and Table 2
+10.3390/buildings14082548,IS,iron sand fine aggregate,4297,,11.2,73.9,1.71,4.88,0.95,Section 2.1.4 and Table 2

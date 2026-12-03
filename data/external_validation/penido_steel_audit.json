@@ -1,0 +1,111 @@
+{
+  "source_paper": "10.1016/j.conbuildmat.2022.127896",
+  "source_repo": "https://github.com/cidengcnpq/concrete_compressive_strength_1",
+  "training_rows_28d": 146,
+  "original_research_groups": 30,
+  "effective_cv_groups": 30,
+  "research_group_sizes": {
+    "ABU-EISHAH ET AL., 2012": 3,
+    "AL-NEGHEIMISH ET AL., 1997": 3,
+    "ALJBOUR, S. H. ET AL., 2017": 4,
+    "ALQARNI ET AL., 2020": 1,
+    "ANASTASIOU ET AL., 2014": 1,
+    "ANDRADE, 2018": 12,
+    "APARICIO ET AL., 2020": 2,
+    "ARRIBAS, I. ET AL., 2015": 2,
+    "AWOYERA ET AL., 2021": 15,
+    "BIAN, Z. ET AL., 2021": 25,
+    "BISKRI ET AL., 2017": 2,
+    "DE SOUZA ET AL., 2016": 2,
+    "DEVI ET AL., 2014": 10,
+    "DIOTTI ET AL., 2021": 1,
+    "FALESCHINI, F. ET AL., 2016": 3,
+    "FARIA, 2007": 6,
+    "HUANG ET AL., 2016": 1,
+    "KHALAF, M. A. ET AL., 2020": 8,
+    "MALATHY ET AL., 2021": 4,
+    "NETINGER ET AL., 2011": 2,
+    "PANG ET AL., 2015": 1,
+    "PAPACHRISTOFOROU ET AL., 2020": 1,
+    "QASRAWI ET AL., 2009": 12,
+    "ROYCHAND, R. ET AL., 2020": 1,
+    "SAXENA ET AL., 2018": 5,
+    "SEZER AND GULDEREN, 2015": 6,
+    "STIEF ET AL., 2009": 1,
+    "VLÁCLAVÍK ET AL., 2020": 6,
+    "YU ET AL., 2016": 3,
+    "ZAGO, S. C., 2019": 3
+  },
+  "lab_rows_28d": 20,
+  "exact_lab_recipe_overlap": 0,
+  "literature_strength_range_mpa_source_adjusted": [
+    9.37007874015748,
+    92.24409448818898
+  ],
+  "lab_strength_range_mpa_source_adjusted": [
+    11.904761904761905,
+    41.61904761904761
+  ],
+  "lab_strength_range_mpa_as_measured": [
+    12.5,
+    43.699999999999996
+  ],
+  "full_steel_slag_substitution_training_count": 31,
+  "full_steel_slag_substitution_lab_count": 20,
+  "feature_columns": [
+    "Cement",
+    "Fine steel slag aggregate",
+    "Coarse steel slag aggregate",
+    "Natural fine aggregate",
+    "Natural coarse aggregate",
+    "Water/cement",
+    "Mix water",
+    "Admixture (%)",
+    "Pozzolanic additions",
+    "Cementitious additions",
+    "Filler"
+  ],
+  "source_mortar_percentage_above_100_count": 9,
+  "pre_fit_exclusion": "Mortar fraction column excluded from all models due to inconsistent calculation across author workbooks and values exceeding 100% in Banco_28.",
+  "method": "Leave-one-original-study-out. Tied recipes connect studies after rounding predictors at 5 decimals. Selection uses only literature-fold RMSE. The lab is untouched until final evaluation.",
+  "cross_validation": {
+    "Ridge": {
+      "held_out_study_cv": {
+        "mae_mpa": 15.924722239606979,
+        "rmse_mpa": 57.11653374610869,
+        "r2": -8.983220162034943,
+        "bias_mpa_pred_minus_observed": 5.963371923317463
+      }
+    },
+    "Random forest": {
+      "held_out_study_cv": {
+        "mae_mpa": 8.184501796898216,
+        "rmse_mpa": 10.239556262668168,
+        "r2": 0.6791446868269881,
+        "bias_mpa_pred_minus_observed": 0.334685997568203
+      }
+    },
+    "Gradient boosting": {
+      "held_out_study_cv": {
+        "mae_mpa": 8.636971190782102,
+        "rmse_mpa": 10.98404757394927,
+        "r2": 0.6307914305714326,
+        "bias_mpa_pred_minus_observed": 2.1574724126222082
+      }
+    }
+  },
+  "selected_model": "Random forest",
+  "held_out_lab_selected_model": {
+    "mae_mpa": 13.028502383789919,
+    "rmse_mpa": 14.058543855806938,
+    "r2": -1.8202060572338827,
+    "bias_mpa_pred_minus_observed": 13.028502383789919
+  },
+  "held_out_lab_training_mean_baseline": {
+    "mae_mpa": 12.868772367274222,
+    "rmse_mpa": 14.980603836018,
+    "r2": -2.202276286914547,
+    "bias_mpa_pred_minus_observed": 12.423267046394361
+  },
+  "included_scope": "Additional steelmaking-slag aggregate analysis. Models and data were not reused for the SCM model."
+}

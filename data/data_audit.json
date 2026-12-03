@@ -1,0 +1,20 @@
+{
+  "yeh_rows_liu_same_mix_exact": 122,
+  "yeh_rows_liu_same_mix_within_1kg_m3": 122,
+  "n_uci_raw": 1030,
+  "n_uci_unique_mix": 427,
+  "n_uci_unique_mix_age_strength": 1005,
+  "n_liu_raw": 1456,
+  "n_liu_included": 631,
+  "n_liu_eligible_sources": 107,
+  "liu_decisions": {
+    "included": 631,
+    "silica_fume_present_or_unknown": 677,
+    "yeh_source": 122,
+    "ambiguous_source": 26
+  },
+  "liu_strength_range": [
+    6.09,
+    106.51
+  ]
+}

@@ -1,0 +1,37 @@
+study_id,doi,mix_id,aggregate,age,strength,strength_sd,n_specimens,specimen_geometry,copper_slag_fine_replacement_pct,replacement_basis,source_location,splitting_strength,density_kg_m3,effective_wc,density_basis,strength_ci95_halfwidth
+Durai2024,10.1016/j.dib.2023.109837,Control,natural aggregate,7,13.48148148,0.33945005,3,150 mm cube,0,reported mix proportions,Original workbook Overall Data rows 8-10,,,,,
+Durai2024,10.1016/j.dib.2023.109837,Control,natural aggregate,14,18.9037037,0.1118494,3,150 mm cube,0,reported mix proportions,Original workbook Overall Data rows 8-10,,,,,
+Durai2024,10.1016/j.dib.2023.109837,Control,natural aggregate,28,21.00740741,0.09251849,3,150 mm cube,0,reported mix proportions,Original workbook Overall Data rows 8-10,,,,,
+Durai2024,10.1016/j.dib.2023.109837,C123,natural aggregate with modified binder,7,15.62962963,0.46259244,3,150 mm cube,0,reported mix proportions,Original workbook Overall Data rows 11-13,,,,,
+Durai2024,10.1016/j.dib.2023.109837,C123,natural aggregate with modified binder,14,20.08888889,0.36379346,3,150 mm cube,0,reported mix proportions,Original workbook Overall Data rows 11-13,,,,,
+Durai2024,10.1016/j.dib.2023.109837,C123,natural aggregate with modified binder,28,23.55555556,0.19372884,3,150 mm cube,0,reported mix proportions,Original workbook Overall Data rows 11-13,,,,,
+Durai2024,10.1016/j.dib.2023.109837,FA45,copper slag and foundry sand,7,15.91111111,0.3355482,3,150 mm cube,50,reported mix proportions,Original workbook Overall Data rows 14-16,,,,,
+Durai2024,10.1016/j.dib.2023.109837,FA45,copper slag and foundry sand,14,21.24444444,0.35555556,3,150 mm cube,50,reported mix proportions,Original workbook Overall Data rows 14-16,,,,,
+Durai2024,10.1016/j.dib.2023.109837,FA45,copper slag and foundry sand,28,23.22962963,0.2857378,3,150 mm cube,50,reported mix proportions,Original workbook Overall Data rows 14-16,,,,,
+Durai2024,10.1016/j.dib.2023.109837,CA67,sintered fly ash and recycled aggregate,7,16.82962963,0.44518457,3,150 mm cube,0,reported mix proportions,Original workbook Overall Data rows 17-19,,,,,
+Durai2024,10.1016/j.dib.2023.109837,CA67,sintered fly ash and recycled aggregate,14,21.25925926,0.466843,3,150 mm cube,0,reported mix proportions,Original workbook Overall Data rows 17-19,,,,,
+Durai2024,10.1016/j.dib.2023.109837,CA67,sintered fly ash and recycled aggregate,28,24.41481481,0.68900835,3,150 mm cube,0,reported mix proportions,Original workbook Overall Data rows 17-19,,,,,
+Durai2024,10.1016/j.dib.2023.109837,CFACA1234567,"copper slag, foundry sand, sintered fly ash and recycled aggregate with modified binder",7,17.31851852,0.53395026,3,150 mm cube,50,reported mix proportions,Original workbook Overall Data rows 20-22,,,,,
+Durai2024,10.1016/j.dib.2023.109837,CFACA1234567,"copper slag, foundry sand, sintered fly ash and recycled aggregate with modified binder",14,22.19259259,0.74943051,3,150 mm cube,50,reported mix proportions,Original workbook Overall Data rows 20-22,,,,,
+Durai2024,10.1016/j.dib.2023.109837,CFACA1234567,"copper slag, foundry sand, sintered fly ash and recycled aggregate with modified binder",28,26.1037037,0.51512115,3,150 mm cube,50,reported mix proportions,Original workbook Overall Data rows 20-22,,,,,
+Zhang2024,10.3390/buildings14082548,Z-1,natural aggregate,28,24.1,,3,100 mm cube,0,volume,"Tables 3–4, Fig. 12 and Section 3.3",1.48,,,,
+Zhang2024,10.3390/buildings14082548,W1+1,copper slag fine aggregate,28,26.4,,3,100 mm cube,20,volume,"Tables 3–4, Fig. 12 and Section 3.3",1.53,,,,
+Zhang2024,10.3390/buildings14082548,W1+2,copper slag fine aggregate,28,30.8,,3,100 mm cube,30,volume,"Tables 3–4, Fig. 12 and Section 3.3",1.7,,,,
+Zhang2024,10.3390/buildings14082548,W1+3,copper slag fine aggregate,28,29.0,,3,100 mm cube,40,volume,"Tables 3–4, Fig. 12 and Section 3.3",1.62,,,,
+Romero2026,10.3390/su18041889,Mix1,natural aggregate,7,28.3,,2,150 × 300 mm cylinder,,,Tables 6–8 and Section 3.3,,2407,0.63,fresh unit weight,
+Romero2026,10.3390/su18041889,Mix1,natural aggregate,28,37.5,,2,150 × 300 mm cylinder,,,Tables 6–8 and Section 3.3,,2407,0.63,fresh unit weight,
+Romero2026,10.3390/su18041889,Mix1,natural aggregate,60,42.7,,1,150 × 300 mm cylinder,,,Tables 6–8 and Section 3.3,,2407,0.63,fresh unit weight,
+Romero2026,10.3390/su18041889,Mix2,"copper slag gravel and sand, copper tailings sand",7,44.6,,2,150 × 300 mm cylinder,,,Tables 6–8 and Section 3.3,,2981,0.51,fresh unit weight,
+Romero2026,10.3390/su18041889,Mix2,"copper slag gravel and sand, copper tailings sand",28,55.3,,2,150 × 300 mm cylinder,,,Tables 6–8 and Section 3.3,,2981,0.51,fresh unit weight,
+Romero2026,10.3390/su18041889,Mix2,"copper slag gravel and sand, copper tailings sand",60,62.2,,1,150 × 300 mm cylinder,,,Tables 6–8 and Section 3.3,,2981,0.51,fresh unit weight,
+Romero2026,10.3390/su18041889,Mix3,"copper slag gravel and sand, copper tailings sand",7,37.7,,2,150 × 300 mm cylinder,,,Tables 6–8 and Section 3.3,,2924,0.6,fresh unit weight,
+Romero2026,10.3390/su18041889,Mix3,"copper slag gravel and sand, copper tailings sand",28,46.9,,2,150 × 300 mm cylinder,,,Tables 6–8 and Section 3.3,,2924,0.6,fresh unit weight,
+Romero2026,10.3390/su18041889,Mix3,"copper slag gravel and sand, copper tailings sand",60,51.4,,1,150 × 300 mm cylinder,,,Tables 6–8 and Section 3.3,,2924,0.6,fresh unit weight,
+Kubissa2018,10.5755/j01.sace.22.1.20006,M,magnetite and basalt coarse aggregate; copper slag fine aggregate,28,37.9,,6,100 mm cube,100,fraction of fine aggregate assigned to copper slag,Tables 1–2,,3444,0.48,bulk density (Table 1),2.2
+Kubissa2018,10.5755/j01.sace.22.1.20006,M,magnetite and basalt coarse aggregate; copper slag fine aggregate,90,52.4,,6,100 mm cube,100,fraction of fine aggregate assigned to copper slag,Tables 1–2,,3444,0.48,bulk density (Table 1),4.0
+Kubissa2018,10.5755/j01.sace.22.1.20006,Ba,barite coarse aggregate; copper slag fine aggregate,28,39.2,,6,100 mm cube,100,fraction of fine aggregate assigned to copper slag,Tables 1–2,,3445,0.48,bulk density (Table 1),2.4
+Kubissa2018,10.5755/j01.sace.22.1.20006,Ba,barite coarse aggregate; copper slag fine aggregate,90,48.7,,6,100 mm cube,100,fraction of fine aggregate assigned to copper slag,Tables 1–2,,3445,0.48,bulk density (Table 1),2.8
+Kubissa2018,10.5755/j01.sace.22.1.20006,R-P,amphibolite coarse aggregate; natural fine aggregate,28,43.3,,6,100 mm cube,0,fraction of fine aggregate assigned to copper slag,Tables 1–2,,2578,0.48,bulk density (Table 1),4.5
+Kubissa2018,10.5755/j01.sace.22.1.20006,R-P,amphibolite coarse aggregate; natural fine aggregate,90,52.0,,6,100 mm cube,0,fraction of fine aggregate assigned to copper slag,Tables 1–2,,2578,0.48,bulk density (Table 1),2.8
+Kubissa2018,10.5755/j01.sace.22.1.20006,R-CS,amphibolite coarse aggregate; copper slag fine aggregate,28,50.3,,6,100 mm cube,100,fraction of fine aggregate assigned to copper slag,Tables 1–2,,2660,0.48,bulk density (Table 1),2.2
+Kubissa2018,10.5755/j01.sace.22.1.20006,R-CS,amphibolite coarse aggregate; copper slag fine aggregate,90,65.0,,6,100 mm cube,100,fraction of fine aggregate assigned to copper slag,Tables 1–2,,2660,0.48,bulk density (Table 1),3.0

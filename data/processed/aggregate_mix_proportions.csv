@@ -1,0 +1,12 @@
+﻿doi,study_id,mix_id,cement_kg_m3,water_free_kg_m3,water_total_kg_m3,natural_fine_kg_m3,natural_coarse_kg_m3,copper_slag_fine_kg_m3,copper_slag_coarse_kg_m3,copper_tailings_fine_kg_m3,magnetite_coarse_kg_m3,barite_coarse_kg_m3,basalt_coarse_kg_m3,admixture_one_kg_m3,admixture_one_label,admixture_two_kg_m3,admixture_two_label,source_location
+10.3390/buildings14082548,Zhang2024,Z-1,373,,205,671,1093,0,0,0,0,0,0,,,,,Table 4
+10.3390/buildings14082548,Zhang2024,W1+1,373,,205,537,1093,166,0,0,0,0,0,,,,,Table 3
+10.3390/buildings14082548,Zhang2024,W1+2,373,,205,470,1093,248,0,0,0,0,0,,,,,Table 3
+10.3390/buildings14082548,Zhang2024,W1+3,373,,205,403,1093,332,0,0,0,0,0,,,,,Table 3
+10.3390/su18041889,Romero2026,Mix1,300,168,195,947,947,0,0,0,0,0,0,0.9,ViscoCrete GL 1303,0,,Table 6; theoretical dry aggregate dosage per 1000 L
+10.3390/su18041889,Romero2026,Mix2,300,168,176,0,0,338,1569,507,0,0,0,2.1,ViscoCrete GL 1303,0.253,arsenic marker,Table 6; theoretical dry aggregate dosage per 1000 L
+10.3390/su18041889,Romero2026,Mix3,300,180,188,0,0,335,1554,502,0,0,0,1.65,Plastocrete HP450,0.251,arsenic marker,Table 6; theoretical dry aggregate dosage per 1000 L
+10.5755/j01.sace.22.1.20006,Kubissa2018,M,300,,144,0,0,678,0,0,1978,0,340,3,superplasticizer,0,,Table 1
+10.5755/j01.sace.22.1.20006,Kubissa2018,Ba,300,,144,0,0,441,0,0,0,2557,0,3,superplasticizer,0,,Table 1
+10.5755/j01.sace.22.1.20006,Kubissa2018,R-P,300,,144,661,1469,0,0,0,0,0,0,3,superplasticizer,0,,Table 1; natural coarse is amphibolite
+10.5755/j01.sace.22.1.20006,Kubissa2018,R-CS,300,,144,0,1467,745,0,0,0,0,0,4.5,superplasticizer,0,,Table 1; natural coarse is amphibolite
