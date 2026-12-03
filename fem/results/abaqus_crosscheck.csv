@@ -1,0 +1,2 @@
+job,n_top_nodes,reaction_N,E_Abaqus_MPa,E_Python_MPa,relative_difference_pct
+slag_elastic_checked,101,905.9836529000003,45299.182645000015,45299.18268014912,-7.759324294198677e-08

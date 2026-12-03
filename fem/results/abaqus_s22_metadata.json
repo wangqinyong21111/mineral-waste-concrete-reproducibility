@@ -1,0 +1,16 @@
+{
+  "bottom_rf2_N": 905.9836525917053, 
+  "bottom_u2_mm": -8.970135203263833e-36, 
+  "component": "S22", 
+  "element_count": 40000, 
+  "element_type": "CPS3", 
+  "field_position": "INTEGRATION_POINT", 
+  "frame_value": 1.0, 
+  "increment": 1, 
+  "job": "slag_elastic_checked.odb", 
+  "node_count": 20301, 
+  "s22_positive": "tension", 
+  "step": "ElasticCompression", 
+  "top_rf2_N": -905.983648777008, 
+  "top_u2_mm": -0.03999999910593033
+}

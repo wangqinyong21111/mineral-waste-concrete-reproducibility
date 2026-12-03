@@ -1,0 +1,10 @@
+mix,specimen,age_day,w_c,E_MPa,role,source
+SSC-0.55,SSC-0.55-01,28,0.55,39907,held_out_mix_same_study,"Yu (2017), Chapter 4, Table 4.4"
+SSC-0.55,SSC-0.55-02,28,0.55,40118,held_out_mix_same_study,"Yu (2017), Chapter 4, Table 4.4"
+SSC-0.55,SSC-0.55-03,28,0.55,39503,held_out_mix_same_study,"Yu (2017), Chapter 4, Table 4.4"
+SSC-0.4,SSC-0.4-01,28,0.4,45252,calibration,"Yu (2017), Chapter 4, Table 4.4"
+SSC-0.4,SSC-0.4-02,28,0.4,45677,calibration,"Yu (2017), Chapter 4, Table 4.4"
+SSC-0.4,SSC-0.4-03,28,0.4,45202,calibration,"Yu (2017), Chapter 4, Table 4.4"
+SSC-0.3,SSC-0.3-01,28,0.3,45899,held_out_mix_same_study,"Yu (2017), Chapter 4, Table 4.4"
+SSC-0.3,SSC-0.3-02,28,0.3,45733,held_out_mix_same_study,"Yu (2017), Chapter 4, Table 4.4"
+SSC-0.3,SSC-0.3-03,28,0.3,45173,held_out_mix_same_study,"Yu (2017), Chapter 4, Table 4.4"
